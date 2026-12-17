@@ -33,7 +33,7 @@ dependencies = [
     "requests",
     "requests-mock",
     "ruff",
-    "sentry-sdk",
+    "sentry-sdk<3",
     "sphinx",
     "sphinx-rtd-theme",
     "sphinxcontrib-httpdomain",
